@@ -86,4 +86,4 @@ python -m PyInstaller --noconfirm --clean --onefile --windowed ^
 
 ## Credits
 
-Based on **GLBGLTFtoPSG-v1.4** by SunJay and Dumbad; enhanced by GavinSkateMan and Tuukkas. Xbox/RX2 port and unified launcher build on the same foundation.
+SunJay, Dumbad, RenderWareGavin, Tuukkas, Wissp. 
